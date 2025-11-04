@@ -34,4 +34,5 @@
 - **`git branch -m master main`** 
     - Renames the current branch from *master* to *main*.  
 
-- **`git checkout main`** 
+- **`git checkout main`**  
+    - main branch
