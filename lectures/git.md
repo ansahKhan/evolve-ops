@@ -6,6 +6,8 @@
    - Creates and switches to a new branch named *features/123-playwrighthtml* for developing a specific feature or task.  
 - **`git add -A`** 
    - Stages all changes (new, modified, deleted files) for the next commit.  
+- **`git add "lectures/git.md"`**
+   - stages specific files
 - **`git commit -m "update html"`** 
    - Saves the staged changes with a descriptive commit message.  
 - **`git push`** 
